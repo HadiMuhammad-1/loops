@@ -1,0 +1,30 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1>sum of number</h1>
+    <input placeholder="Enter Number" id="sum_num">
+    <button id="sum_button">Calculate Sum</button>
+    <div id="sum"></div>
+</body>
+
+<script>
+let sumNumber = document.getElementById("sum_num")
+let sumButton = document.getElementById("sum_button")
+let sumDiv = document.getElementById("sum")
+
+let renderSum = () => {
+    let numberValue = sumNumber.value
+    let total = 0
+
+    for (let x = 1; x <= numberValue; x++) {
+        total = total + x
+    }
+
+    sumDiv.innerHTML =   total 
+}
+
+sumButton.addEventListener("click", renderSum)
+</script>
+</html>

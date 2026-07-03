@@ -1,0 +1,35 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Even Numbers</h1>
+
+    <input placeholder="Starting No" id="starting" />
+    <input placeholder="Ending No" id="ending" />
+    <button id="table_button">Show Numbers</button>
+    <div id="table"></div>
+
+    <script>
+        let startingNo = document.getElementById("starting")
+        let endingNo = document.getElementById("ending")
+        let tableBtn = document.getElementById("table_button")
+        let tableDiv = document.getElementById("table")
+
+        let renderTable = () => {
+            let startingNoValue = startingNo.value
+            let endingNoValue = endingNo.value
+            tableDiv.innerHTML = ""
+            for (x = startingNoValue; x <= endingNoValue; x++) {
+                if (x % 2 == 0) {
+                    let para = "<p>" + x + "</p>"
+                    tableDiv.innerHTML += para
+                }
+            }
+        }
+        tableBtn.addEventListener("click", renderTable)
+
+    </script>
+</body
+
+</html>
